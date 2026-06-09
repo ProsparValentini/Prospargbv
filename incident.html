@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Report GBV Incident</title>
+    <link rel="stylesheet" href="mystyle.css">
+    </head>
+<body>
+<header>
+
+    <h1>GENDER-BASED VIOLENCE REPORTING AND AWARENESS SYSTEM</h1>
+
+<div class="topbar">
+
+    <div class="right">
+        <a href="dashboard.html">Home</a>
+    </div>
+     
+</div>
+</header>
+
+<section class="intro">
+    <h2>Gender Violence Incident Report form</h2>
+</section>
+
+    <form id="gbvForm"
+      action="submit_incident.php"
+      method="POST"
+      enctype="multipart/form-data">
+
+      <h2>Reporter Information</h2>
+
+<label>Full Name (Optional)</label>
+<input type="text" name="reporter_name">
+
+<label>Phone Number</label>
+<input type="text" name="reporter_phone">
+
+<label>Email</label>
+<input type="email" name="reporter_email">
+
+<label>Report Type</label>
+<select name="report_type">
+    <option>Anonymous</option>
+    <option>Identified</option>
+</select>
+
+<h2>Victim Information</h2>
+
+<label>Victim Name</label>
+<input type="text" name="victim_name">
+
+<label>Gender</label>
+<select name="victim_gender">
+    <option>Female</option>
+    <option>Male</option>
+    <option>Other</option>
+</select>
+
+<label>Age</label>
+<input type="number" name="victim_age">
+
+<h2>Incident Details</h2>
+
+<label>Type of Violence</label>
+<select name="violence_type">
+
+<option>Physical Violence</option>
+<option>Sexual Violence</option>
+<option>Psychological Abuse</option>
+<option>Verbal Abuse</option>
+<option>Economic Abuse</option>
+<option>Cyber Violence</option>
+
+</select>
+
+<label>Date of Incident</label>
+<input type="date" name="incident_date">
+
+<label>Location</label>
+<input type="text" name="incident_location">
+
+<label>Description</label>
+
+<textarea
+name="incident_description"
+rows="6"></textarea>
+
+<h2>Suspect Information</h2>
+
+<label>Suspect Name</label>
+<input type="text" name="suspect_name">
+
+<label>Relationship to Victim</label>
+
+<select name="relationship_to_victim">
+
+<option>Family Member</option>
+<option>Partner</option>
+<option>Friend</option>
+<option>Teacher</option>
+<option>Student</option>
+<option>Neighbor</option>
+<option>Stranger</option>
+
+</select>
+
+<h2>Support Needed</h2>
+
+<select name="assistance_needed">
+
+<option>Medical Assistance</option>
+<option>Counselling</option>
+<option>Legal Assistance</option>
+<option>Emergency Protection</option>
+
+</select>
+
+<h2>Upload Evidence</h2>
+
+<input
+type="file"
+name="evidence_file">
+
+<br><br>
+
+<label>
+<input type="checkbox" required>
+I understand that this report will be handled confidentially.
+</label>
+
+<br><br>
+
+<button type="submit">
+Submit Report
+</button>
+
+</form>
+
+<script src="script.js"></script>
+</body>  
+</html>
